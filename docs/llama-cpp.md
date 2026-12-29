@@ -82,7 +82,8 @@ Use the model id returned by `/v1/models`.
 - Dense models are fastest fully in VRAM. Partial offload sends every token through PCIe and RAM.
 - MoE models read only the active experts per token. File size sets whether the model fits, while active parameters and memory bandwidth set speed.
 - On 16 GB unified memory, keep total use at 14 GB to 15 GB and close heavy apps for long chats. Prefer MoE models with few active parameters. Plan for 8K to 32K context even when a card advertises 1M.
-- KV memory grows with context, layers, KV heads, and precision. Q8 with flash attention cuts it further. Hybrid sliding-window and linear-attention layers need less.
+- Model memory lines use q8_0 KV with flash attention, which takes 1.0625 bytes per cached value. They count full attention over the full context, including repeated slots in looped models, sliding-window layers only to their window, and the sparse indexer caches for Qwen4 and Mistral. Loaded estimates add roughly 1.5 GB or 10% for runtime, compute, and recurrent state. Qwen4's 11.5 GB n-gram table stays on SSD and is not counted.
+- Those figures are total memory, not VRAM, and omit the desktop and browser. When KV outgrows VRAM, llama.cpp keeps it in RAM at a speed cost.
 
 ## Troubleshooting
 

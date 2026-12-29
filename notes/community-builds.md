@@ -22,9 +22,9 @@ Reasoning-trimmed fine-tunes on Unsloth dynamic GGUFs. The changes are Apache 2.
 
 HenchBench ran its 26 scenarios on one M3 Max with 128 GB unified memory, MLX, and a 180-second limit per scenario. It reported quality, completion, and speed separately.
 
-## Neutrino-2
+## [Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)
 
-Fermion Research · 4.8 GB · separate runtime · [card](https://huggingface.co/FermionResearch/Neutrino-2) · [research post](https://www.fermionresearch.com/research/neutrino-2/)
+Fermion Research · 4.8 GB · separate runtime · [research post](https://www.fermionresearch.com/research/neutrino-2/)
 
 Fermion compressed Thinking Machines' 26.4B Inkling 2 Mini into a 4.8 GB checkpoint, about 10.9x smaller than 16-bit weights. It runs in the `fermion-research` runtime, not llama.cpp. The weights use the Fermion Community License 1.1: free for research, education, personal use, and companies under $1M revenue and funding after registration. Larger companies need a commercial license. The Collider CLI is Apache 2.0.
 

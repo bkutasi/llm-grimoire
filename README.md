@@ -35,7 +35,7 @@ VRAM is your graphics card memory. RAM is your computer's main memory. Unified m
 
 ## Scores and limits
 
-Scores come from Artificial Analysis, AI-Leaderboard.dev, and model cards. Compare numbers within one source, and check whether a result is independent or vendor-run. A 9 GB download can use 12 GB once it runs because the conversation, the program, and your desktop also need memory. Commands here have not been run on every machine. If loading fails, lower context or use a smaller quant.
+Scores come from Artificial Analysis, AI-Leaderboard.dev, and model cards. Compare numbers within one source, and check whether a result is independent or vendor-run. A model file is only part of memory use: MiniCPM5-15B-A2.5B loads at about 11 GB and reaches about 15 GB at 256K context before desktop apps. Commands here have not been run on every machine. If loading fails, lower context or use a smaller quant.
 
 ## More notes
 
